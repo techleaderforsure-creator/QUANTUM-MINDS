@@ -1,0 +1,6 @@
+{
+  "name": "SolarSmart AI",
+  "description": "Smart Electricity Load Calculator and Rooftop Solar Capacity Planner with state tariff modeling, appliance load analysis, interactive engineering diagrams, and PDF reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
